@@ -1,24 +1,21 @@
 {
-  "version": 2,
-  "updated": "2024-05-20",
+  "version": 3,
+  "updated": "2026-11-30",
   "routes": [
     { "name": "直连", "prefix": "" },
-    { "name": "gh-proxy.com", "prefix": "https://gh-proxy.com/" },
-    { "name": "ghproxy.net", "prefix": "https://ghproxy.net/" },
     { "name": "ghfast.top", "prefix": "https://ghfast.top/" },
-    { "name": "gh-proxy.org", "prefix": "https://gh-proxy.org/" },
-    { "name": "moeyy", "prefix": "https://github.moeyy.xyz/" },
-    { "name": "ghproxy.cc", "prefix": "https://ghproxy.cc/" },
-    { "name": "gh.llkk.cc", "prefix": "https://gh.llkk.cc/" },
-    { "name": "gitmirror", "prefix": "https://hub.gitmirror.com/" },
-    { "name": "gh-proxy.net", "prefix": "https://gh-proxy.net/" },
-    { "name": "ghproxy.cfd", "prefix": "https://ghproxy.cfd/" }
+    { "name": "gh.monlor.com", "prefix": "https://gh.monlor.com/" },
+    { "name": "gh-proxy.com", "prefix": "https://gh-proxy.com/" },
+    { "name": "cors.isteed", "prefix": "https://cors.isteed.cc/" },
+    { "name": "akams", "prefix": "https://github.akams.cn/" },
+    { "name": "xget-cf", "prefix": "https://xget.xi-xu.me/gh/" },
+    { "name": "ghproxy.net", "prefix": "https://ghproxy.net/" },
+    { "name": "gh.h233", "prefix": "https://gh.h233.eu.org/" }
   ],
   "sites": [
     { "name": "gh-proxy.at9.net", "base": "https://gh-proxy.at9.net", "kind": "path" },
-    { "name": "cors.isteed.cc", "base": "https://cors.isteed.cc/", "kind": "prefix" },
     { "name": "kkgithub", "base": "https://kkgithub.com", "kind": "path" },
     { "name": "bgithub", "base": "https://bgithub.xyz", "kind": "path" },
-    { "name": "hub.fgit.cf", "base": "https://hub.fgit.cf", "kind": "path" }
+    { "name": "cors.isteed.cc", "base": "https://cors.isteed.cc/", "kind": "prefix" }
   ]
 }
