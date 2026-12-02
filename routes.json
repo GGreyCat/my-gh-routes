@@ -110,8 +110,7 @@
     { "name": "cors.isteed",                "prefix": "https://cors.isteed.cc/" },
     { "name": "akams",                      "prefix": "https://github.akams.cn/" },
     { "name": "gh.h233",                    "prefix": "https://gh.h233.eu.org/" },
-    { "name": "down.nigx",                    "prefix": "https://down.nigx.cn/" },
-    { "name": "github.catvod",                    "prefix": "https://github.catvod.com/" },
+    { "name": "down.nigx",                  "prefix": "https://down.nigx.cn/" },
     { "name": "xget-cf",                    "prefix": "https://xget.xi-xu.me/gh/" }
   ]
 }
